@@ -1,7 +1,7 @@
 {
   "topo": {
     "titulo": "Delimitação de bacias e análise de uso do solo para dezenas de pontos de monitoramento de uma vez.",
-    "texto": "Automatizamos o geoprocessamento que normalmente é feito ponto a ponto no QGIS. Num teste com 200 delimitações, o trabalho manual levou cerca de um mês. Com as nossas rotinas, a entrega saiu em até 24 horas.",
+    "texto": "Automatizamos o geoprocessamento que normalmente é feito ponto a ponto no QGIS. Em uma área com 200 delimitações, o trabalho manual leva cerca de um mês. Com as nossas rotinas, a entrega sai em até 24 horas.",
     "botao_principal": "Enviar seus dados",
     "botao_secundario": "Ver os serviços",
     "imagem": "assets/img/Infográfico Sintropik Geo_ Soluções Geoespaciais (6).png",
